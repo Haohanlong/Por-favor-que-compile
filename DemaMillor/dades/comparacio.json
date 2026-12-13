@@ -1,0 +1,19 @@
+{
+  "dataset": "synthetic",
+  "split": "val",
+  "profiles": 100,
+  "rows": 10000,
+  "targets": [
+    "fatigue",
+    "peak"
+  ],
+  "scale_max": 10,
+  "mae_5_input_levels": [
+    1.4499,
+    1.406
+  ],
+  "mae_11_input_levels": [
+    1.4259,
+    1.3856
+  ]
+}

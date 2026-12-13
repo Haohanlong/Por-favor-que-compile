@@ -1,0 +1,51 @@
+{
+  "synthetic_only": true,
+  "scale_max": 10,
+  "version": "dm-2.0",
+  "targets": [
+    "fatigue",
+    "peak"
+  ],
+  "rows": 100000,
+  "profiles": 1000,
+  "by_ms_type": {
+    "rrms": 20000,
+    "spms": 20000,
+    "ppms": 20000,
+    "unknown": 20000,
+    "no_answer": 20000
+  },
+  "partitions": {
+    "test": 100,
+    "train": 800,
+    "val": 100
+  },
+  "val": {
+    "mae_repeat_today": [
+      1.596,
+      1.5662
+    ],
+    "mae_base": [
+      1.4259,
+      1.3856
+    ],
+    "mae_personal": [
+      1.4089,
+      1.3767
+    ]
+  },
+  "test": {
+    "mae_repeat_today": [
+      1.576,
+      1.5947
+    ],
+    "mae_base": [
+      1.4093,
+      1.4122
+    ],
+    "mae_personal": [
+      1.3919,
+      1.3951
+    ]
+  }
+}
